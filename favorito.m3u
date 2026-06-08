@@ -1,0 +1,137 @@
+#EXTM3U
+#EXTINF:0 type="stream" channelId="4775" group="General", Canal 1
+https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
+#EXTINF:0 type="stream" channelId="4513" group="General" logo="https://i.imgur.com/Nn8BtH5.png", Canal 2
+https://alba-cr-repretel-c2.stream.mediatiquestream.com/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Music" logo="https://i.imgur.com/sgRDRBK.jpg", Canal 3 KMK TV
+https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2016/06/Canal-4-Costa-Rica-en-vivo-Online.png", Canal 4
+https://alba-cr-repretel-c4.stream.mediatiquestream.com/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/sAYNKJ8.png", Garabito TV
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="2659" group="General" logo="https://i.imgur.com/nfKJftW.png", Canal 6
+https://alba-cr-repretel-c6.stream.mediatiquestream.com/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="WTV Nicaragua" group="Int. América" logo="https://graph.facebook.com/WTVNicaraguacanal20/picture?width=200&height=200", WTV Nicaragua
+https://cloudvideo.servers10.com:8081/8130/index.m3u8
+#EXTINF:0 type="stream" channelId="3366" group="General", Canal 8
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:0 type="stream" channelId="-1" logo="https://i.imgur.com/7HbISMV.png", TV Sur Canal 9
+http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General", Canal10
+https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+#EXTINF:0 type="stream" channelId="4166" group="General" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/512px-Repretel_11_logo.png", Canal 11
+https://alba-cr-repretel-c11.stream.mediatiquestream.com/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/EBtgnxR.png", 360 RFTV
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/9Nh2mo9.png", Antena Seis TV
+https://video1.azulstream.com:8081/antenaseistv/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" logo="https://i.imgur.com/1aNEo6U.png", Canal 14 San Carlos
+http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/Vcd40AL.png", Cartago Medios TV
+https://acceso.mediosdecostarica.com:3511/live/cartagomediostvlive.m3u8
+#EXTINF:0 type="stream" channelId="-1" logo="https://i.imgur.com/0DZB3eB.png", Colosal TV
+http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" logo="https://i.imgur.com/N4pFVVF.png", Costa Rica Channel
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General", Telesistemas
+https://k20.usastreams.com:8081/telesistema/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/cIvfnsa.jpg", Telered
+https://rtv.fullhd-streaming.com:19360/telered/telered.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png", Coto Brus TV
+https://cloudvideo.servers10.com:8081/8030/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png", GAMTV
+https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Entertainment;Music" logo="https://gextv.com/LOGO-WHITE.png", Gex TV
+https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg", Limón TV
+http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/5xw86wu.png", Los Santos TV
+https://lstv.duckdns.org:449/hls/lstv.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/Lj2jRn3.png", Nicoya TV
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="News" logo="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg", Norte Informativo TV
+https://videohd.live:19360/8076/8076.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg", SOY Plancha TV
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.imgur.com/KImqYnN.jpeg", Vintage Music
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.imgur.com/Dvo1b82.png", VM Latino
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Sports" logo="https://i.imgur.com/2ZcUXbE.png", Radio Turrialba TV Sports (576p)
+https://live21.bozztv.com/akamaissh101/ssh101/turrialbatv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Entertainment" logo="https://i.imgur.com/KYtJp8F.png", Super Cable
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/obTnd32.png", Sarapiqui TV
+http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/m3xu6Ms.png", TeleBrunca
+https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Entertainment" logo="https://i.imgur.com/5Rc8mA5.png", TeleMas
+https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" logo="https://i.imgur.com/eRwYxc2.png", Tele Uno
+http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/aadWnIx.jpg", Trivision 36
+https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.imgur.com/KVVU9PI.png", Urbano TV
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Entertainment" logo="https://i.imgur.com/300c1ZH.png", ¡OPA!
+https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Music" logo="https://i.imgur.com/zEi8eMC.png", Video Tour Channel
+http://k4.usastreams.com/videotour/videotour/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.imgur.com/HzGs1Eh.png", VoiceOver Radio TV
+https://cloudvideo.servers10.com:8081/8198/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/XvktUBB.jpg", Zurquí TV
+https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.ibb.co/pjsGq3RM/in35.png", Cine35mm
+https://live20.bozztv.com/giatv/giatv-live35mm/live35mm/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://costaricatelevision.com/sites/default/files/styles/og_image/public/2023-05/tvretro-palmares-costa-rica.png.webp?itok=Bcs7bhqg", TV RETRO PALMARES
+https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.postimg.cc/j5Hd1Ypj/retrocr.jpg", RETRO TV
+https://live20.bozztv.com/akamaissh101/ssh101/retrotvcr2025/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="Canal 6 Multimedios Mexico" group="Int. América" logo="https://graph.facebook.com/multimediostv/picture?width=200&height=200", Canal 6 Multimedios Mexico
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="TVGE 1 Guinea Ecuatorial" group="Musica", RetroMusicTV
+https://stream.enlineatv.net/hls/retromusic/1_2/index.m3u8?tkn=2333110130
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://i.imgur.com/mev90pC.jpg", TicaVisión
+https://5eac7b031d945.streamlock.net/TICAVISION/_definst_/TICAVISION/chunklist_w534427036.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="General" logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijz7t59elLHMSS2FMijZ-BddlC2j33j-9DCQdjYpzHa1iKqokevj8dtgs9RkBKIlAmFXXGXOMUni3_vLjJ9eaxcodHBvayYy6pYJqlp5xgzXjqLJjFQc2wbgdVr66wopHNU_DVuAdrkd12L55aCOdctjTlb_OC03FI8jx-CafMP5pWz15vYXrFTuZvb83f/s400/CANAL%208.png", RetroCartoons
+https://live20.bozztv.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Series" logo="https://scontent.fanf4-1.fna.fbcdn.net/v/t39.30808-6/475298422_498138673312420_3704627904080761763_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFBgdxZHSlWPWeoB3KbhFWKBqIoBCqlR1kGoigEKqVHWXyecdfoEJpv0jQ7J0Tl_dk&_nc_ohc=Cj2YvaxwEoAQ7kNvwG4BKdR&_nc_oc=AdnLvsSBvZUsiiErLjr8y0z85E7Qwn8KaJKbvDrv3qXgFvLA6nE572_O0mXvSNoP0N0&_nc_zt=23&_nc_ht=scontent.fanf4-1.fna&_nc_gid=sXwAdd9lm1vNVB_M4u_YmA&oh=00_AfuuDFUg0JQIC3-BFN9JymZFi07QkQLpkc4muZaTj3420g&oe=698BE6D4", TELECLASICA
+https://stmv7.voxtvhd.com.br/teleclasica/teleclasica/playlist.m3u8?hls_ctx=4pr39294
+#EXTINF:0 type="stream" channelId="1954" group="General" logo="https://cdn.mitvstatic.com/channels/las-estrellas-m.png", LAS ESTRELLAS
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
+#EXTINF:0 type="stream" channelId="3729" group="General" logo="https://tvazteca.brightspotcdn.com/dims4/default/972dd95/2147483647/strip/true/crop/500x100+0+0/resize/1350x270!/format/webp/quality/70/?url=http%3A%2F%2Ftv-azteca-brightspot.s3.amazonaws.com%2Ff8%2Fea%2F359e1c7343eca0a070d5850f8971%2Ftvai-logo-ok.png", Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun_480p.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica", Memorias Classic
+https://video.xtrematv.com:3576/live/memoriasclassiclive.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica", Memorias Tropical
+https://video.xtrematv.com:3361/live/memoriastropicallive.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica", Memorias Corazón
+https://video.xtrematv.com:3401/live/grupomemoriaslive.m3u8
+#EXTINF:0 type="stream" channelId="-1", Memorias Toons
+https://video.xtrematv.com:3812/live/memoriastoonslive.m3u8
+#EXTINF:0 type="stream" channelId="-1", MemoriasFilm
+https://video.xtrematv.com:3725/live/memoriasfilmlive.m3u8
+#EXTINF:0 type="stream" channelId="-1", MemoriasSeries
+https://video.xtrematv.com:3633/live/memoriasserieslive.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Musica" logo="https://i.imgur.com/hwuaomt.png", IQ Channel
+https://rtmp.info/iqtv/envivo/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Undefined" logo="https://i.imgur.com/KUpgeOf.png", TeleSUR Costa Rica
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
+#EXTINF:0 type="stream" channelId="-1" group="Undefined" logo="https://i.imgur.com/OpHYYZA.png", TV Sur Canal 14
+https://k20.usastreams.com:8081/tvsur/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", RetroX
+https://lbgo.bozztv.com/ssh101/ssh101/retyroxtv/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1", RetroX+
+https://lbgo.bozztv.com/ssh101/ssh101/retp/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="88 Stereo" group="Costa Rica" logo="http://www.88stereo.com/wp-content/uploads/2017/05/88Stereo-logoweb.png" tvg-country="CR", 88 Stereo
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="CGTN China" group="Int. Asia" logo="https://graph.facebook.com/cgtnenespanol/picture?width=200&height=200", CGTN China
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:0 type="stream" channelId="805", NBA
+https://vishnu.embedindia.st/secure/EKLWaBXTGmUQyYhwMXHXxgYsJNbGswfe/1780695000/1780723800/sanantoniospurs/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" channelId="-1", NBA 2
+https://netanyahu.embedindia.st/secure/xVnXZuIkNLUYRkrSgSKGNwUAeXmVkXiq/1780695000/1780723800/sanantoniospurs/index.m3u8
+#EXTINF:0 type="stream" channelId="-1", AnimeStation
+https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8
+#EXTINF:0 type="stream" channelId="-1", BestClasicTV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
